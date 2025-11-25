@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MyApp Login</title>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SECTION -->
+    <div class="left-section">
+        <h1 class="brand">facebook</h1>
+        <p class="tagline">
+            Connect with friends and world around you on Facebook.
+        </p>
+    </div>
+
+    <!-- RIGHT SECTION -->
+    <div class="right-section">
+        <div class="login-card">
+
+            <form method="POST" action="/login">
+
+                <input type="email" name="email" placeholder="Email address" required>
+                <input type="password" name="password" placeholder="Password" required>
+
+                <button type="submit" class="login-btn">Log in</button>
+
+                <a href="#" class="forgot">Forgot password?</a>
+
+                <div class="divider"></div>
+
+                <button type="button" class="create-btn">Create new account</button>
+            </form>
+
+        </div>
+
+        <p class="create-page">
+            <a href="#">Create a Page</a> for a celebrity, brand or business.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
